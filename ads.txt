@@ -1,0 +1,2 @@
+# Add the official Google AdSense line here after approval, for example:
+# google.com, pub-XXXXXXXXXXXXXXXX, DIRECT, f08c47fec0942fa0

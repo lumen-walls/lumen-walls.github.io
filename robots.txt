@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://phunggiakhanhevn-dot.github.io/lumen-walls/sitemap.xml
